@@ -1,0 +1,25 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.list-group-item.active {
+  background-color: yellow;
+  border-color: #198754;
+  font-weight: bold;
+}
+
+.card-title small {
+  font-size: 0.875em;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
